@@ -1,0 +1,22 @@
+import React from 'react';
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import Login from './Login';
+import SignUp from './SignUp';
+import Reset from './Reset';
+import Dashboard from './Dashboard';
+import Form from '../components/Form';
+
+const Stack = createNativeStackNavigator();
+
+const Landing = () => {
+  return (
+    <Stack.Navigator>
+      <Stack.Screen name="LoginScreen" component={Form} />
+      <Stack.Screen name="SignUp" component={SignUp} />
+      <Stack.Screen name="ResetPassword" component={Reset} />
+      <Stack.Screen name="Dashboard" component={Dashboard} />
+    </Stack.Navigator>
+  );
+};
+
+export default Landing;
